@@ -20,6 +20,5 @@ def register():
     username = request.form['username']
     return f"<h3>Registration Successful! Welcome {username}</h3>"
 
-if __name__ == '__main__':
-    webbrowser.open("http://127.0.0.1:5000")
-    app.run(debug=True)
+if __name__ == "__main__":
+    app.run(host="0.0.0.0", port=5000)
